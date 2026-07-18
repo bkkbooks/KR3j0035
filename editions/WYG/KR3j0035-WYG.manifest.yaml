@@ -24,11 +24,11 @@ assets:
   - {seq: 4, filename: KR3j0035_004-WYG.yaml, hash: 'sha256:dc17fc73ac07877edb749e1848e1628934864e513a8ba2a4b809136aa7e80eae'}
   - {seq: 5, filename: KR3j0035_005-WYG.yaml, hash: 'sha256:0b00846bee8c9aff0f8a2ab3c227cdc95a868ebbb704e71b9980cfc8dfb6a8af'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3j0035_000-WYG.markers.yaml, hash: 'sha256:4ed54ea6324f4463a46123bd7d3ea9710beabdaf6bb3b4e9cf95c557bcc83547'}
-  - {seq: 1, role: markers, filename: assets/KR3j0035_001-WYG.markers.yaml, hash: 'sha256:a3fafdc7f7d0a9882f6f84025ffc3481614cbb4a01c9db6890d5c02263e0901b'}
-  - {seq: 2, role: markers, filename: assets/KR3j0035_002-WYG.markers.yaml, hash: 'sha256:67cc1a1b1475165d98a829924881e128843e5ac904b789256b189ed688c3b3e2'}
-  - {seq: 3, role: markers, filename: assets/KR3j0035_003-WYG.markers.yaml, hash: 'sha256:780d6a304463e01d48befe37c9e7dd66b4498858a4494405d9b3cc5d847f9949'}
-  - {seq: 4, role: markers, filename: assets/KR3j0035_004-WYG.markers.yaml, hash: 'sha256:52bfc091701a84cf3d2b2a52ad876caa48296e2a6f9f21de0f9d797d083ac334'}
+  - {seq: 0, role: markers, filename: assets/KR3j0035_000-WYG.markers.yaml, hash: 'sha256:742b89325ae445c2cf913e146d28d5c6c29dba55328080b60661266f1ce71f92'}
+  - {seq: 1, role: markers, filename: assets/KR3j0035_001-WYG.markers.yaml, hash: 'sha256:6d019a534dcb4549a47ac84408860ed58811bccb3fc904c0a2b349e0bf729530'}
+  - {seq: 2, role: markers, filename: assets/KR3j0035_002-WYG.markers.yaml, hash: 'sha256:690ae050b3acf82533a68f783fa774ae700ef0b0981ae7bd97e31c0ae1baea84'}
+  - {seq: 3, role: markers, filename: assets/KR3j0035_003-WYG.markers.yaml, hash: 'sha256:879ee352ac0debf040d85043a2560575a4b21a115a2660b85afc2b600ce8f4f4'}
+  - {seq: 4, role: markers, filename: assets/KR3j0035_004-WYG.markers.yaml, hash: 'sha256:537796cdf3e09fab6f44d964d1a86015fc26b6ef6df67cbbdfffda8abbac5d19'}
   - {seq: 5, role: markers, filename: assets/KR3j0035_005-WYG.markers.yaml, hash: 'sha256:505276dbe3b1f7ee72b0969e3a37c8701a94db40490c443e7adb6974a5d5c203'}
 table_of_contents:
 - ref:
@@ -101,4 +101,4 @@ table_of_contents:
   label: 卷末
   type: section
   level: 1
-hash: sha256:45b687617e73bb98b7b6e9ec306184090c191cf4674b31ddbe55745c22f58523
+hash: sha256:f6f231d597fd65a68dd300b0ce1b02ee96e2ff0c78a533961bc4227181f817fe
